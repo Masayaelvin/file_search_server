@@ -1,0 +1,109 @@
+2025-03-01 16:32:49,144 - INFO - File path loaded from config: /path/to/your/linux/files
+2025-03-01 16:32:49,144 - INFO - SSL Enabled: False
+2025-03-01 16:32:49,145 - INFO - File path: /path/to/your/linux/files, REREAD_ON_QUERY: True
+2025-03-01 16:32:49,146 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: False
+2025-03-01 16:33:07,794 - INFO - New connection from ('127.0.0.1', 48292)
+2025-03-01 16:33:07,795 - INFO - Received from ('127.0.0.1', 48292): 99;85;25;21;93;0;70;94;
+2025-03-01 16:33:07,795 - ERROR - ⚠️ Error handling client ('127.0.0.1', 48292): Error searching file '/path/to/your/linux/files': [Errno 2] No such file or directory: '/path/to/your/linux/files'
+2025-03-01 16:33:07,795 - INFO - Closed connection to ('127.0.0.1', 48292)
+2025-03-01 16:37:00,392 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 16:37:00,393 - INFO - SSL Enabled: True
+2025-03-01 16:37:00,393 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 16:37:00,394 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: True
+2025-03-01 16:37:00,397 - ERROR - ❌ SSL setup failed: [Errno 2] No such file or directory
+2025-03-01 16:40:28,743 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 16:40:28,744 - INFO - SSL Enabled: True
+2025-03-01 16:40:28,744 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 16:40:28,746 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: True
+2025-03-01 16:40:28,748 - ERROR - ❌ SSL setup failed: [Errno 2] No such file or directory
+2025-03-01 16:46:54,828 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 16:46:54,829 - INFO - SSL Enabled: True
+2025-03-01 16:46:54,829 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 16:46:54,832 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: True
+2025-03-01 16:46:54,835 - ERROR - ❌ SSL setup failed: [Errno 2] No such file or directory
+2025-03-01 16:49:33,897 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 16:49:33,898 - INFO - SSL Enabled: True
+2025-03-01 16:49:33,898 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 16:49:33,899 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: True
+2025-03-01 16:49:33,902 - ERROR - ❌ SSL setup failed: [Errno 2] No such file or directory
+2025-03-01 16:52:39,559 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 16:52:39,560 - INFO - SSL Enabled: True
+2025-03-01 16:52:39,560 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 16:52:39,561 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: True
+2025-03-01 16:52:39,630 - ERROR - ❌ SSL setup failed: [Errno 2] No such file or directory
+2025-03-01 16:52:58,445 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 16:52:58,446 - INFO - SSL Enabled: True
+2025-03-01 16:52:58,446 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 16:52:58,447 - INFO - ✅ Server started on 0.0.0.0:44445, SSL: True
+2025-03-01 16:52:58,449 - INFO - ✅ SSL Encryption Enabled
+2025-03-01 16:53:10,730 - INFO - New connection from ('127.0.0.1', 48302)
+2025-03-01 16:53:10,738 - INFO - Received from ('127.0.0.1', 48302): 99;85;25;21;93;0;70;94;
+2025-03-01 16:53:10,905 - INFO - Sent to ('127.0.0.1', 48302): STRING EXISTS
+2025-03-01 16:53:10,913 - INFO - Closed connection to ('127.0.0.1', 48302)
+2025-03-01 18:31:07,569 - INFO - New connection from ('127.0.0.1', 48304)
+2025-03-01 18:31:07,775 - INFO - Received from ('127.0.0.1', 48304): 99;85;25;21;93;0;70;94;
+2025-03-01 18:31:09,579 - INFO - Sent to ('127.0.0.1', 48304): STRING EXISTS
+2025-03-01 18:31:09,607 - INFO - Closed connection to ('127.0.0.1', 48304)
+2025-03-01 18:31:15,175 - INFO - New connection from ('127.0.0.1', 48306)
+2025-03-01 18:31:15,176 - INFO - Received from ('127.0.0.1', 48306): 99;85;25;21;93;0;70;94;
+2025-03-01 18:31:15,192 - INFO - Sent to ('127.0.0.1', 48306): STRING EXISTS
+2025-03-01 18:31:15,193 - INFO - Closed connection to ('127.0.0.1', 48306)
+2025-03-01 18:31:20,741 - INFO - New connection from ('127.0.0.1', 48308)
+2025-03-01 18:31:20,741 - INFO - Received from ('127.0.0.1', 48308): 99;85;25;21;93;0;70;94;
+2025-03-01 18:31:20,754 - INFO - Sent to ('127.0.0.1', 48308): STRING EXISTS
+2025-03-01 18:31:20,754 - INFO - Closed connection to ('127.0.0.1', 48308)
+2025-03-01 18:34:13,014 - INFO - New connection from ('127.0.0.1', 48310)
+2025-03-01 18:34:13,016 - INFO - Received from ('127.0.0.1', 48310): 99;85;25;21;93;0;70;94;
+2025-03-01 18:34:13,048 - INFO - Sent to ('127.0.0.1', 48310): STRING EXISTS
+2025-03-01 18:34:13,083 - INFO - Closed connection to ('127.0.0.1', 48310)
+2025-03-01 18:36:57,637 - INFO - New connection from ('127.0.0.1', 48312)
+2025-03-01 18:36:57,638 - INFO - Received from ('127.0.0.1', 48312): 99;85;25;21;93;0;70;94;
+2025-03-01 18:36:57,650 - INFO - Sent to ('127.0.0.1', 48312): STRING EXISTS
+2025-03-01 18:36:57,650 - INFO - Closed connection to ('127.0.0.1', 48312)
+2025-03-01 18:43:05,500 - INFO - New connection from ('127.0.0.1', 48314)
+2025-03-01 18:43:05,500 - INFO - Received from ('127.0.0.1', 48314): 99;85;25;21;93;0;70;94;
+2025-03-01 18:43:05,513 - INFO - Sent to ('127.0.0.1', 48314): STRING EXISTS
+2025-03-01 18:43:05,513 - INFO - Closed connection to ('127.0.0.1', 48314)
+2025-03-01 18:50:39,467 - ERROR - ⚠️ Server accept() failed: EOF occurred in violation of protocol (_ssl.c:1145)
+2025-03-01 18:50:39,514 - INFO - New connection from ('127.0.0.1', 48318)
+2025-03-01 18:50:39,525 - INFO - Received from ('127.0.0.1', 48318): 99;85;25;21;93;0;70;94;
+2025-03-01 18:50:39,633 - INFO - Sent to ('127.0.0.1', 48318): STRING EXISTS
+2025-03-01 18:50:39,655 - INFO - Closed connection to ('127.0.0.1', 48318)
+2025-03-01 18:50:50,012 - INFO - New connection from ('127.0.0.1', 48320)
+2025-03-01 18:50:50,012 - INFO - Received from ('127.0.0.1', 48320): 99;85;25;21;93;0;70;94;
+2025-03-01 18:50:50,023 - INFO - Sent to ('127.0.0.1', 48320): STRING EXISTS
+2025-03-01 18:50:50,024 - INFO - Closed connection to ('127.0.0.1', 48320)
+2025-03-01 21:29:21,686 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 21:29:21,699 - INFO - SSL Enabled: True
+2025-03-01 21:29:21,700 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 21:29:21,749 - INFO - ✅ Server started on 0.0.0.0:44445,                    SSL: True
+2025-03-01 21:29:21,758 - INFO - ✅ SSL Encryption Enabled
+2025-03-01 21:29:34,629 - INFO - New connection from ('127.0.0.1', 48542)
+2025-03-01 21:29:34,640 - INFO - Received from ('127.0.0.1', 48542): 99;85;25;21;93;0;70;94;
+2025-03-01 21:29:34,658 - INFO - Sent to ('127.0.0.1', 48542): STRING EXISTS
+2025-03-01 21:29:34,659 - INFO - Closed connection to ('127.0.0.1', 48542)
+2025-03-01 21:31:36,732 - INFO - New connection from ('127.0.0.1', 48544)
+2025-03-01 21:31:36,733 - INFO - Received from ('127.0.0.1', 48544): 99;85;25;21;93;0;70;94;
+2025-03-01 21:31:36,766 - INFO - Sent to ('127.0.0.1', 48544): STRING EXISTS
+2025-03-01 21:31:36,767 - INFO - Closed connection to ('127.0.0.1', 48544)
+2025-03-01 21:34:40,323 - INFO - New connection from ('127.0.0.1', 48546)
+2025-03-01 21:34:40,324 - INFO - Received from ('127.0.0.1', 48546): 99;85;25;21;93;0;70;94;
+2025-03-01 21:34:40,338 - INFO - Sent to ('127.0.0.1', 48546): STRING EXISTS
+2025-03-01 21:34:40,338 - INFO - Closed connection to ('127.0.0.1', 48546)
+2025-03-01 21:49:47,011 - INFO - New connection from ('127.0.0.1', 48548)
+2025-03-01 21:49:47,341 - INFO - Received from ('127.0.0.1', 48548): 99;85;25;21;93;0;70;94;
+2025-03-01 21:49:51,143 - INFO - Sent to ('127.0.0.1', 48548): STRING EXISTS
+2025-03-01 21:49:51,245 - INFO - Closed connection to ('127.0.0.1', 48548)
+2025-03-01 21:53:57,795 - INFO - New connection from ('127.0.0.1', 48550)
+2025-03-01 21:53:57,813 - INFO - Received from ('127.0.0.1', 48550): 99;85;25;21;93;0;70;94;
+2025-03-01 21:53:57,826 - INFO - Sent to ('127.0.0.1', 48550): STRING EXISTS
+2025-03-01 21:53:57,827 - INFO - Closed connection to ('127.0.0.1', 48550)
+2025-03-01 21:54:35,496 - INFO - File path loaded from config: /home/Elvin/file_search_server/search_data/200.txt
+2025-03-01 21:54:35,497 - INFO - SSL Enabled: True
+2025-03-01 21:54:35,497 - INFO - File path: /home/Elvin/file_search_server/search_data/200.txt, REREAD_ON_QUERY: True
+2025-03-01 21:54:35,556 - INFO - ✅ Server started on 0.0.0.0:44445,                    SSL: True
+2025-03-01 21:54:35,691 - INFO - ✅ SSL Encryption Enabled
+2025-03-01 21:54:37,633 - INFO - New connection from ('127.0.0.1', 48552)
+2025-03-01 21:54:37,641 - INFO - Received from ('127.0.0.1', 48552): 99;85;25;21;93;0;70;94;
+2025-03-01 21:54:37,693 - INFO - Sent to ('127.0.0.1', 48552): STRING EXISTS
+2025-03-01 21:54:37,693 - INFO - Closed connection to ('127.0.0.1', 48552)

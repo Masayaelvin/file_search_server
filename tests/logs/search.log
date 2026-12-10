@@ -1,0 +1,14 @@
+DEBUG: 2025-02-27 19:05:17 | Query: 'Python is great.' | Result: STRING EXISTS | Execution Time: 0.323ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Python is great.' | Result: STRING EXISTS | Execution Time: 0.341ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Nonexistent line' | Result: STRING NOT FOUND | Execution Time: 0.189ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Nonexistent line' | Result: STRING NOT FOUND | Execution Time: 0.003ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Hello' | Result: STRING NOT FOUND | Execution Time: 0.126ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Hello' | Result: STRING NOT FOUND | Execution Time: 0.003ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Hello, world!' | Result: STRING EXISTS | Execution Time: 0.135ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'ChatGPT is amazing!' | Result: STRING EXISTS | Execution Time: 0.002ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Python is great.' | Result: STRING EXISTS | Execution Time: 0.126ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Nonexistent line' | Result: STRING NOT FOUND | Execution Time: 0.072ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Python is great.' | Result: STRING EXISTS | Execution Time: 0.002ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Nonexistent line' | Result: STRING NOT FOUND | Execution Time: 0.003ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'Hello, world!' | Result: STRING EXISTS | Execution Time: 0.058ms
+DEBUG: 2025-02-27 19:05:17 | Query: 'ChatGPT is amazing!' | Result: STRING EXISTS | Execution Time: 0.032ms

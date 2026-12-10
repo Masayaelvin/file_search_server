@@ -1,0 +1,5 @@
+Client:('127.0.0.1', 48544) | DEBUG: 2025-03-01 21:31:36        | Query: '99;85;25;21;93;0;70;94;'| Result: STRING EXISTS         | Execution Time: 32.538ms
+Client:('127.0.0.1', 48546) | DEBUG: 2025-03-01 21:34:40        | Query: '99;85;25;21;93;0;70;94;'| Result: STRING EXISTS         | Execution Time: 13.058ms
+Client:('127.0.0.1', 48548) | DEBUG: 2025-03-01 21:49:51        | Query: '99;85;25;21;93;0;70;94;'| Result: STRING EXISTS         | Execution Time: 3768.667ms
+Client:('127.0.0.1', 48550) | DEBUG: 2025-03-01 21:53:57        | Query: '99;85;25;21;93;0;70;94;'| Result: STRING EXISTS         | Execution Time: 11.872ms
+DEBUG: 2025-03-01 21:54:37 | Client: ('127.0.0.1', 48552) | Query: '99;85;25;21;93;0;70;94;' | Result: STRING EXISTS | Execution Time: 27.024ms
